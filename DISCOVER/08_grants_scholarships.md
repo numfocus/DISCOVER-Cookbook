@@ -27,13 +27,10 @@ Registration vs. Travel &amp; Lodging
     - [Galaxy](https://galaxyproject.org) deals with this by having a separate entity (the Galaxy Community Fund) offer sponsorships.
     
 - Payment
-  - Supported participants are often required to cover various expenses up front, with the expectation of reimbursement from the sponsor. However, this can be difficult for many participants who may not have the financial resources to do so.
-    - To mitigate this issue, sponsors should cover as many expenses as possible directly, including flights, hotels (and deposits), and other major costs.
-    - For expenses that cannot be paid directly, sponsors can utilize systems like Ramp, which allow for the creation of virtual credit cards. These cards can be assigned to supported participants, ensuring that expenses are charged directly to the sponsor, eliminating the need for participants to pay out of pocket.
-  - Typically, recipients either submit receipts for reimbursement, have direct expenses paid for by the organizing committee, or are granted a lump sum up-front.
-  - We encourage conferences to pay for things directly rather than making attendees pay and wait to be reimbursed, or at least offer this as an option for people who want to use it. 
-    - Waiting for reimbursement can be a financial burden on scholarship recipients.
-
+  - Avoid requiring participants to pay up front and wait for reimbursement. Some participants may be unable to attend if they have to cover these costs themselves.
+  - Pay for flights and lodging directly whenever possible. Confirm with the hotel in advance that it can charge the sponsor for any deposit required at check-in.
+  - For expenses you can't pay directly, offer participants an advance or a virtual credit card billed to the sponsor. Services such as [Ramp](https://ramp.com/) let sponsors issue these cards.
+    
 **Where to seek funding**
 
 - How to attract funding for scholarships?
